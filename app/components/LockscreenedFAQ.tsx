@@ -32,7 +32,7 @@ const FAQ_ITEMS: FAQItem[] = [
   {
     question: "Which wallets are supported?",
     answer:
-      "Phantom is supported for Solana collections. On a phone, open LockScreened inside Phantom’s browser to connect and sign in.",
+      "LockScreened supports Phantom, Solflare, and other compatible Solana Wallet Standard wallets. On mobile, we recommend accessing LockScreened through your wallet’s built-in browser for the best experience.",
   },
   {
     question: "What happens to my NFTs when I use the locker?",
