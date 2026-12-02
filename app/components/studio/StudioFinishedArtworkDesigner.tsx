@@ -366,6 +366,10 @@ export default function StudioFinishedArtworkDesigner({
               PNG / WebP / JPEG · local preview only · nothing uploads
             </span>
           </label>
+          <p style={{ margin: "8px 0 14px", fontSize: 12, lineHeight: 1.6, color: "#c9c9c9" }}>
+            Not sure how to organize completed NFT images? <a href="/studio-examples/lockscreened-finished-artwork-example.zip" download style={{ color: "#fff", textDecoration: "underline", textUnderlineOffset: 3 }}>Download a folder example (ZIP)</a>.
+            {" "}This is an organization guide; the designer currently previews one representative NFT image, not a full-folder import.
+          </p>
           {sampleKey ? <>
             <span style={muted}>Sample kept on this browser only; clearing browser data removes it. This is not an artwork backup.</span>
             {file ? <button type="button" style={smallButton} onClick={async () => {

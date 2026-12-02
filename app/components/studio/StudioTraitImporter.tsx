@@ -405,6 +405,10 @@ export default function StudioTraitImporter({ collectionId, savedTraitCount = 0 
         <strong>CHOOSE TRAIT FOLDER</strong>
         <span>PNG / WebP · LMNFT-style layer folders supported</span>
       </label>
+      <p style={{ margin: "10px 0 16px", fontSize: 12, lineHeight: 1.6, color: "#c9c9c9" }}>
+        New to trait folders? <a href="/studio-examples/lockscreened-layered-traits-example.zip" download style={{ color: "#fff", textDecoration: "underline", textUnderlineOffset: 3 }}>Download an example folder (ZIP)</a>.
+        {" "}Extract it, replace the text placeholders with real PNG/WebP artwork, then select the extracted folder above.
+      </p>
 
       {guardrail ? (
         <div className={guardrail.ok ? "budgetOk" : "budgetBad"}>
