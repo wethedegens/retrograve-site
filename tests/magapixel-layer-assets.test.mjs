@@ -10,6 +10,8 @@ test("MAGApixel layer lookup finds shipped assets with legacy filenames", async 
     ["Head", "Hair 2.0"],
     ["Head", "USS Gerard L. Ford Hat"],
     ["Head", "White Gold Logo Golf Hat"],
+    ["Head", "Winston Churchill Hat"],
+    ["Head", "Winston Churchhill Hat"],
   ]) {
     const [first] = magapixelLayerCandidates(type, value);
     await access(new URL("../public" + first, import.meta.url));

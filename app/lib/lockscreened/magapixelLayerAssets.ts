@@ -4,6 +4,7 @@ const LEGACY_FILENAMES: Readonly<Record<string, string>> = {
   "head/hair-2-0": "hair-2.0.png",
   "head/uss-gerard-l-ford-hat": "uss-gerard-l.-ford-hat.png",
   "head/white-gold-logo-golf-hat": "white-gold logo-golf-hat.png",
+  "head/winston-churchill-hat": "winston-churchhill-hat.png",
 };
 
 function slugify(value: string) {
